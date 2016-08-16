@@ -2,6 +2,7 @@
 
 PokeEase was created with user experience in mind, installation being no exception.
 
+### Steps to get everything working
 1. Download your favorite bot. At the moment we support PokeMobBot, as well as NecroBot and it's many forks.
 2. Make sure your bot is configured to use WebSockets and port `14251`.
   * For PokeMobBot:
