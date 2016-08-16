@@ -2,6 +2,9 @@
 
 # Welcome to the PokeEase wiki
 
-## Table of contents
+## Table-of-contents
 
-1. [[Table of contents]]
+1. [[How to install]]
+2. [[How to contribute]]
+3. [[Frequently asked questions]]
+4. [[About us]]
