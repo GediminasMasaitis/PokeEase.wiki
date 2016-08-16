@@ -2,3 +2,6 @@
 
 # Welcome to the PokeEase wiki
 
+## Table of contents
+
+1. [[Table of contents]]
