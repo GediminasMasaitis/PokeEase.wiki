@@ -10,5 +10,5 @@
 * [[About PokeEase]]
 
 ### This Project is licensed as GNU (GNU GENERAL PUBLIC LICENSE v3)
-You can read the lincense [here](https://github.com/GediminasMasaitis/PokeEase/blob/master/LICENSE).
+You can read the lincense [here](https://github.com/GediminasMasaitis/PokeEase/blob/master/LICENSE).<br/>
 TLDR [here](https://tldrlegal.com/license/gnu-general-public-license-v3-(gpl-3)).
