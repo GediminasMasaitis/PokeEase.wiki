@@ -1,3 +1,5 @@
+![PokeEase](http://imgur.com/dSbvne3.png)
+
 # How to use
 
 PokeEase was created with user experience in mind, installation being no exception.
