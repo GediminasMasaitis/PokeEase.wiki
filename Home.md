@@ -4,7 +4,7 @@
 
 ## Table of contents
 
-1. [[How to install]]
+1. [[How to use]]
 2. [[How to contribute]]
 3. [[Frequently asked questions]]
 4. [[About us]]
