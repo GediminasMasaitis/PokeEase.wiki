@@ -8,3 +8,5 @@
 * [[How to contribute]]
 * [[Frequently asked questions]]
 * [[About PokeEase]]
+
+## This Project is licensed as GNU (GNU GENERAL PUBLIC LICENSE v3)
