@@ -3,7 +3,7 @@
 # FAQ
 
 **How do I run this bot?**<br/>
-This is not a bot. This is only a visualizer GUI - it's purpose is to display what your actual bot is doing.
+This is not a bot - never was, never will be. This tool is only a visualizer (or GUI) - it's purpose is to display what your actual bot is doing.
 
 **How do I run this visualizer?**<br/>
 Read our usage guide: [[How to use]].
