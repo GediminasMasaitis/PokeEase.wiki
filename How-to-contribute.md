@@ -4,7 +4,7 @@
 
 ### Bug reports, suggestions
 
-We have an [issue tracker](https://github.com/GediminasMasaitis/PokeEase/issues), there you can report all bugs and post your suggestions.
+We have an [issue tracker](https://github.com/GediminasMasaitis/PokeEase/issues), there you can report all bugs and post your suggestions. Try to be detailed, when reporting a problem, if possible, include steps required to reproduce it.
 
 ### Development
 
