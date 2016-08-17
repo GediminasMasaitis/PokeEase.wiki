@@ -6,7 +6,7 @@
 
 * [[How to use]]
 * [[How to contribute]]
-* [[FAQ]]
+* [[Frequently Asked Questions]]
 * [[About PokeEase]]
 
 ### This Project is licensed as GNU (GNU GENERAL PUBLIC LICENSE v3)
