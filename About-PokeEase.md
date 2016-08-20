@@ -12,5 +12,6 @@ PokeEase is an open source project licenced with GPLv3, where anyone can and is 
 * **Admin / lead designer**: https://github.com/iTayGNR - Discord: `itayganor#9128`
 * **Developer**: https://github.com/nurx-pokeease - Discord `nurx#0170`
 * **Developer**: https://github.com/kauegimenes - Discord `kaue#8290`
+* **Moderator**: Discord `Mewtwo#0902`
 
  You can find us most of the time over at our [Discord](https://discord.gg/Q9T2USY).
