@@ -20,5 +20,7 @@ PokeEase was created with user experience in mind, installation being no excepti
   * Using [git](https://git-scm.com/) and cloning our [repository](https://github.com/GediminasMasaitis/PokeEase.git)
 4. Start your bot of choice
 5. In your PokeEase folder, go to folder `src`, and run `index.html`.
+**OR**
+5. In your PokeEase folder, run `launch.bat` to launch the GUI in borderless chrome window.
 
 If you notice any bugs, report them on our GitHub [issue tracker](https://github.com/GediminasMasaitis/PokeEase/issues).
