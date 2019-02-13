@@ -8,8 +8,8 @@ PokeEase is a Pokemon GO bot visualizer (GUI), whose purpose is to show what Pok
 ### The team
 PokeEase is an open source project licenced with GPLv3, where anyone can and is encouraged to contribute. We do however have a team that is actively working to bring you updates:
 
-* **Admin / lead developer**: https://github.com/GediminasMasaitis - Discord: `Gedas#9879`
-* **Admin / lead designer**: https://github.com/iTayGNR - Discord: `itayganor#9128`
+* **Admin + lead developer**: https://github.com/GediminasMasaitis - Discord: `Gedas#9879`
+* **Admin + lead designer**: https://github.com/itayganor - Discord: `itayganor#9128`
 * **Developer**: https://github.com/nurx-pokeease - Discord `nurx#0170`
 * **Developer**: https://github.com/kauegimenes - Discord `kaue#8290`
 * **Moderator**: Discord `Mewtwo#0902`
